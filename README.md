@@ -48,7 +48,7 @@ This repository contains the complete Python source. It does not include the dat
 
 ## Screenshots
 
-These are full pages from real evaluation runs, and the model IDs are the real ones. The interface is in Chinese. Only relay names and prices are masked.
+These are pages from real evaluation runs, shown as they appear in the platform. The interface is in Chinese. Costs read 0.0000 because no token prices were set for these models. Scores reflect one private task set on the dates shown.
 
 ### Code and text models
 
@@ -56,13 +56,13 @@ These are full pages from real evaluation runs, and the model IDs are the real o
 
 ![Leaderboard page with the vendor baseline, tiers and confidence intervals](docs/images/leaderboard.png)
 
-**Evaluation report.** The authenticity verdict comes first, with its evidence. Here Relay C is consistent with the reference channel for `deepseek-v4.1-flash-1214`: its overall score is 1.7 points lower, which is not significant. Scores for each task category follow.
+**Evaluation report.** The authenticity verdict comes first, with its evidence. Here the Volcengine Agent Plan channel (火山Agent Plan) is consistent with the reference channel, Model Router, for `deepseek-v4.1-flash-1214`: its overall score is 1.7 points lower, which is not significant. Scores for each task category follow.
 
 ![Evaluation report with the authenticity verdict and scores by category](docs/images/report.png)
 
 **Score history.** Repeated runs show how stable a channel is. The dashed line marks a change of the task set, and scores on either side of it are not connected.
 
-![Code score history of deepseek-v4.1-flash-1214 on four relays](docs/images/timeline.png)
+![Code score history of deepseek-v4.1-flash-1214 on four channels](docs/images/timeline.png)
 
 **Drawing test.** Models draw the same three scenes as animated SVG, for people to compare and rate. These drawings do not affect the score.
 
