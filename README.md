@@ -52,13 +52,13 @@ These are pages from real evaluation runs, shown as they appear in the platform.
 
 ### Code and text models
 
-**Leaderboard.** Channels are ranked by a weighted score, with 95% confidence intervals under each score. They are grouped into tiers: a channel shares a tier with the tier's leader when the gap between them is not statistically significant. The original vendor's baseline is shown at the top.
+**Leaderboard.** Channels are ranked by a weighted score, with 95% confidence intervals under each score. They are grouped into tiers: a channel shares a tier with the tier's leader when the gap between them is not statistically significant.
 
-![Leaderboard page with the vendor baseline, tiers and confidence intervals](docs/images/leaderboard.png)
+![Leaderboard with tiers and confidence intervals](docs/images/leaderboard.png)
 
-**Evaluation report.** The authenticity verdict comes first, with its evidence. Here the Volcengine Agent Plan channel (火山Agent Plan) is consistent with the reference channel, Model Router, for `deepseek-v4.1-flash-1214`: its overall score is 1.7 points lower, which is not significant. Scores for each task category follow.
+**Evaluation report.** The authenticity verdict comes first, with its evidence. Here the Volcengine Agent Plan channel (火山Agent Plan) is consistent with the reference channel, Model Router, for `deepseek-v4.1-flash-1214`: its overall score is 1.7 points lower, which is not significant. The full page continues with scores for each task category.
 
-![Evaluation report with the authenticity verdict and scores by category](docs/images/report.png)
+![Evaluation report with the authenticity verdict and overall scores](docs/images/report.png)
 
 **Score history.** Repeated runs show how stable a channel is. The dashed line marks a change of the task set, and scores on either side of it are not connected.
 
@@ -66,7 +66,7 @@ These are pages from real evaluation runs, shown as they appear in the platform.
 
 **Drawing test.** Models draw the same three scenes as animated SVG, for people to compare and rate. These drawings do not affect the score.
 
-![SVG drawings of the same three scenes from three channels](docs/images/drawings.png)
+![SVG drawings of the same three scenes by different channels](docs/images/drawings.png)
 
 ### Video generation models
 
@@ -80,9 +80,13 @@ These are pages from real evaluation runs, shown as they appear in the platform.
 
 ### Starting a run
 
-| New code evaluation | New video test |
-|---|---|
-| ![Form for choosing a task set and channels](docs/images/new-evaluation.png) | ![Form for choosing models, prompt and video settings](docs/images/new-video-test.png) |
+**New code evaluation.** Choose a task set, a tier and the channels to test.
+
+![Form for choosing a task set and channels](docs/images/new-evaluation.png)
+
+**New video test.** Choose platforms and models, write the prompt, and set the video options.
+
+![Form for choosing video models and writing the prompt](docs/images/new-video-test.png)
 
 ## How it works
 
