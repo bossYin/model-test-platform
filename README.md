@@ -48,27 +48,41 @@ This repository contains the complete Python source. It does not include the dat
 
 ## Screenshots
 
-The interface is in Chinese. The screenshots show real evaluation runs. Provider names, model names and prices are masked, and the same code always refers to the same model.
+These are pages from real evaluation runs, shown as they appear in the platform. The interface is in Chinese. Costs read 0.0000 because no token prices were set for these models. Scores reflect one private task set on the dates shown.
 
-**Leaderboard.** Channels are ranked by a weighted score, with 95% confidence intervals under each score. They are grouped into tiers: a channel shares a tier with the tier's leader when the gap between them is not statistically significant.
+### Code and text models
 
-![Leaderboard with tiers and confidence intervals](docs/images/leaderboard.png)
+**Leaderboard.** Channels are ranked by a weighted score, with 95% confidence intervals under each score. They are grouped into tiers: a channel shares a tier with the tier's leader when the gap between them is not statistically significant. The original vendor's baseline is shown at the top.
 
-**Authenticity verdict.** Each relay is compared with a reference channel for the same model, and every verdict lists its evidence. Both relays here are consistent with the reference. Relay C scored 7.9 points lower on code, which is a real difference but below the 15-point threshold for a warning.
+![Leaderboard page with the vendor baseline, tiers and confidence intervals](docs/images/leaderboard.png)
 
-![Authenticity verdicts with their evidence](docs/images/verdict.png)
+**Evaluation report.** The authenticity verdict comes first, with its evidence. Here the Volcengine Agent Plan channel (火山Agent Plan) is consistent with the reference channel, Model Router, for `deepseek-v4.1-flash-1214`: its overall score is 1.7 points lower, which is not significant. Scores for each task category follow.
+
+![Evaluation report with the authenticity verdict and scores by category](docs/images/report.png)
 
 **Score history.** Repeated runs show how stable a channel is. The dashed line marks a change of the task set, and scores on either side of it are not connected.
 
-![Code score history of one model on four relays](docs/images/timeline.png)
+![Code score history of deepseek-v4.1-flash-1214 on four channels](docs/images/timeline.png)
 
-**Drawing test.** Models draw the same three scenes as animated SVG, for people to compare by eye. These drawings do not affect the score.
+**Drawing test.** Models draw the same three scenes as animated SVG, for people to compare and rate. These drawings do not affect the score.
 
-![SVG drawings by the same model on two relays](docs/images/drawings.png)
+![SVG drawings of the same three scenes from three channels](docs/images/drawings.png)
+
+### Video generation models
 
 **Video comparison.** Clips generated from one prompt play in sync, with frame stepping, slow motion and zoom. The automatic inspection results are listed below them.
 
 ![Side-by-side video comparison with inspection results](docs/images/video-compare.png)
+
+**Batch progress.** Each batch has a live page with its progress, prompt and results.
+
+![Video batch page with progress and generated clips](docs/images/video-run.png)
+
+### Starting a run
+
+| New code evaluation | New video test |
+|---|---|
+| ![Form for choosing a task set and channels](docs/images/new-evaluation.png) | ![Form for choosing models, prompt and video settings](docs/images/new-video-test.png) |
 
 ## How it works
 
