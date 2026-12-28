@@ -4,7 +4,7 @@
 
 **查清第三方中转实际提供的是什么模型，以及它的质量如何**
 
-[![CI](https://github.com/bossYin/VideoTestPlatform/actions/workflows/ci.yml/badge.svg)](https://github.com/bossYin/VideoTestPlatform/actions/workflows/ci.yml)
+[![CI](https://github.com/bossYin/model-test-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/bossYin/model-test-platform/actions/workflows/ci.yml)
 ![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-async-009688?logo=fastapi&logoColor=white)
 ![Next.js 15](https://img.shields.io/badge/Next.js-15-000000?logo=nextdotjs&logoColor=white)

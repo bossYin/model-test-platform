@@ -36,7 +36,7 @@ async def lifespan(_app: FastAPI):
     await engine.dispose()
 
 
-app = FastAPI(title="VideoTestPlatform", version=VERSION, lifespan=lifespan)
+app = FastAPI(title="Model Test Platform", version=VERSION, lifespan=lifespan)
 app.add_exception_handler(AppError, app_error_handler)
 
 app.add_middleware(
