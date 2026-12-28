@@ -12,7 +12,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-[Problem](#the-problem) · [Screenshots](#screenshots) · [How it works](#how-it-works) · [Architecture](#architecture) · [Quick start](#quick-start) · [Limitations](#limitations) · [Docs](#documentation)
+[Background](#background) · [Problem](#the-problem) · [Screenshots](#screenshots) · [How it works](#how-it-works) · [Architecture](#architecture) · [Quick start](#quick-start) · [Limitations](#limitations) · [Docs](#documentation)
 
 </div>
 
@@ -25,8 +25,14 @@ It has two modules that share accounts, providers and the job queue:
 - **Code and text models.** Coding, tool-calling, contest and long-context tasks are graded automatically. The results feed a leaderboard and an authenticity verdict.
 - **Video generation models.** One form submits a batch across platforms and models. Every result is stored, inspected and played side by side.
 
-> [!NOTE]
-> This repository is a **sample Python version** of the platform, built during an internship. **It is not the system the company uses internally**: that is a separate Go version inside an internal platform, and it is not shown here. **No database is included**, so there are no evaluation records, API keys or private task sets. A fresh install starts empty. Features are frozen as of 2026-12-25.
+## Background
+
+I proposed, designed and built this platform during my internship. It started from a practical question: when a relay says it serves a certain model, can we trust it?
+
+1. **Python version (this repository).** I worked out the evaluation method and built the full system, from the job queue and grading to the leaderboard and web interface. I used it for real evaluation runs, and the screenshots below come from them.
+2. **Go version (in use at the company).** I then brought the platform into the company's internal system, where it was rebuilt in Go together with a colleague. That code belongs to the company and is not public.
+
+This repository contains the complete Python source. It does not include the database, API keys, private task sets or any company code, so a fresh install starts empty. Its features are frozen as of 2026-12-25.
 
 ## The problem
 
